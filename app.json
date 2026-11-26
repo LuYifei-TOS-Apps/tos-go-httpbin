@@ -1,0 +1,33 @@
+{
+  "id": "go-httpbin",
+  "recipe": "go-httpbin-v1",
+  "version": "2.26.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-go-httpbin#readme",
+  "official": "https://github.com/mccutchen/go-httpbin",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "go-httpbin",
+      "auth": "go-httpbin contributors",
+      "descript": "Test HTTP clients against a local service that reflects requests and returns sample responses.",
+      "important": "Developer test API on NAS loopback port 19186.",
+      "release_note": "First TOS release with HTTP request inspection and configurable sample responses."
+    },
+    "zh-cn": {
+      "name": "go-httpbin",
+      "auth": "go-httpbin 贡献者",
+      "descript": "通过本地服务回显请求、返回示例响应，测试 HTTP 客户端。",
+      "important": "开发测试 API 绑定 NAS 本机回环端口 19186。",
+      "release_note": "首次发布 TOS 版本，支持查看 HTTP 请求和生成测试响应。"
+    },
+    "zh-hk": {
+      "name": "go-httpbin",
+      "auth": "go-httpbin 貢獻者",
+      "descript": "透過本機服務回傳請求及範例回應，測試 HTTP 用戶端。",
+      "important": "開發測試 API 綁定 NAS 本機回環連接埠 19186。",
+      "release_note": "首次發佈 TOS 版本，支援檢查 HTTP 請求及產生測試回應。"
+    }
+  }
+}
